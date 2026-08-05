@@ -1,0 +1,478 @@
+/* =====================================================
+   DESIGNED BY YULIIA — SOUL & GLOW PROJECT PAGE
+   ===================================================== */
+
+
+/* =====================
+   GOOGLE FONTS
+   ===================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Alike&family=Sail&family=Spicy+Rice&display=swap');
+
+
+/* =====================
+   VARIABLES
+   ===================== */
+
+:root {
+    --purple: #4b2670;
+    --lavender: #d8dcff;
+    --pink: #e77db2;
+    --dark-pink: #d66ba0;
+    --cream: #ffe9a3;
+    --white: #fffafc;
+
+    --spicy: "Spicy Rice", serif;
+    --sail: "Sail", cursive;
+    --alike: "Alike", serif;
+}
+
+
+/* =====================
+   RESET
+   ===================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background: var(--lavender);
+    color: var(--purple);
+
+    font-family: var(--alike);
+
+    overflow-x: hidden;
+}
+
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* =====================================================
+   HEADER / NAVIGATION
+   ===================================================== */
+
+.site-header {
+    width: 100%;
+    min-height: 110px;
+
+    padding: 20px 6%;
+
+    background: var(--purple);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+}
+
+
+/* =====================
+   LOGO
+   ===================== */
+
+.site-header .logo {
+    display: block;
+
+    width: 185px;
+
+    margin-left: 70px;
+}
+
+
+.site-header .logo img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* =====================
+   NAVIGATION
+   ===================== */
+
+.nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: clamp(30px, 5vw, 75px);
+
+    margin-right: 190px;
+}
+
+
+.nav a {
+    color: var(--lavender);
+
+    font-family: var(--spicy);
+
+    font-size: 1.85rem;
+
+    font-weight: 400;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.nav a:hover {
+    color: var(--cream);
+
+    transform: translateY(-2px);
+}
+
+
+/* Keyboard focus */
+
+a:focus-visible {
+    outline: 3px solid var(--cream);
+
+    outline-offset: 4px;
+
+    border-radius: 6px;
+}
+
+
+/* =====================================================
+   SOUL & GLOW PRESENTATION
+   ===================================================== */
+
+.project-page {
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    background: var(--lavender);
+}
+
+
+.project-presentation {
+    display: block;
+
+    width: 100%;
+
+    max-width: none;
+
+    height: auto;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+.footer {
+    background: var(--purple);
+
+    color: var(--white);
+
+    padding: 30px 7% 55px;
+}
+
+
+.footer-grid {
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr
+        0.7fr
+        0.7fr
+        1.4fr;
+
+    gap: 15px;
+
+    transform: translateX(30px);
+}
+
+
+/* =====================
+   FOOTER LOGO
+   ===================== */
+
+.footer-brand .logo {
+    display: block;
+
+    width: 230px;
+
+    margin-left: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+.footer-brand .logo img {
+    width: 100%;
+
+    height: auto;
+}
+
+
+/* =====================
+   FOOTER PHRASE
+   ===================== */
+
+.footer-brand p {
+    color: var(--lavender);
+
+    font-family: var(--sail);
+
+    margin-left: 20px;
+
+    font-size: 1.25rem;
+}
+
+
+/* Only Yuliia is yellow */
+
+.footer-name {
+    color: var(--cream);
+}
+
+
+/* =====================
+   FOOTER COLUMNS
+   ===================== */
+
+.footer-column {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 7px;
+
+    transform: translateX(30px);
+}
+
+
+/* Footer headings */
+
+.footer-column h3 {
+    color: var(--pink);
+
+    font-family: var(--spicy);
+
+    font-size: 1.35rem;
+
+    font-weight: 400;
+
+    margin-bottom: 7px;
+}
+
+
+/* Footer links */
+
+.footer-column a {
+    color: var(--white);
+
+    font-family: var(--alike);
+
+    font-size: 1.05rem;
+
+    transition:
+        color 0.2s ease;
+}
+
+
+.footer-column a:hover {
+    color: var(--cream);
+}
+
+
+/* =====================================================
+   TABLET
+   ===================================================== */
+
+@media (max-width: 850px) {
+
+    /* Header */
+
+    .site-header {
+        padding: 20px 5%;
+
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+
+    .site-header .logo {
+        width: 130px;
+
+        margin-left: 0;
+    }
+
+
+    .nav {
+        gap: 30px;
+
+        margin-right: 0;
+    }
+
+
+    .nav a {
+        font-size: 1.1rem;
+    }
+
+
+    /* Footer */
+
+    .footer-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 40px;
+
+        transform: none;
+    }
+
+
+    .footer-column {
+        transform: none;
+    }
+
+
+    .footer-brand .logo,
+    .footer-brand p {
+        margin-left: 0;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    /* Header */
+
+    .site-header {
+        padding: 20px;
+    }
+
+
+    .site-header .logo {
+        width: 120px;
+
+        margin-left: 0;
+    }
+
+
+    .nav {
+        width: 100%;
+
+        justify-content: space-between;
+
+        gap: 10px;
+
+        margin-right: 0;
+    }
+
+
+    .nav a {
+        font-size: 0.95rem;
+    }
+
+
+    /* Presentation */
+
+    .project-presentation {
+        width: 100%;
+
+        height: auto;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 45px 25px;
+    }
+
+
+    .footer-grid {
+        grid-template-columns:
+            1fr 1fr;
+
+        gap: 40px 25px;
+
+        transform: none;
+    }
+
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+
+    .footer-brand .logo {
+        width: 160px;
+
+        margin-left: 0;
+    }
+
+
+    .footer-brand p {
+        margin-left: 0;
+    }
+
+
+    .footer-column {
+        transform: none;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+   ===================================================== */
+
+@media (max-width: 380px) {
+
+    .nav a {
+        font-size: 0.85rem;
+    }
+
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

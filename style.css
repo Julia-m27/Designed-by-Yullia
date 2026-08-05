@@ -1,0 +1,1043 @@
+/* =====================================================
+   DESIGNED BY YULIIA — STYLE.CSS
+   ===================================================== */
+
+
+/* =====================
+   GOOGLE FONTS
+   ===================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Alike&family=Sail&family=Spicy+Rice&display=swap');
+
+
+/* =====================
+   VARIABLES
+   ===================== */
+
+:root {
+    --purple: #4b2670;
+    --lavender: #d8dcff;
+    --pink: #e77db2;
+    --dark-pink: #d66ba0;
+    --cream: #ffe9a3;
+    --white: #fffafc;
+
+    --spicy: "Spicy Rice", serif;
+    --sail: "Sail", cursive;
+    --alike: "Alike", serif;
+}
+
+
+/* =====================
+   RESET
+   ===================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--lavender);
+    color: var(--purple);
+    font-family: var(--alike);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.site-header {
+    width: 100%;
+    min-height: 110px;
+
+    padding: 20px 6%;
+
+    background: var(--purple);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+}
+
+
+/* Logo */
+
+.site-header .logo {
+    display: block;
+
+    width: 185px;
+
+    margin-left: 70px;
+}
+
+.site-header .logo img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* Navigation */
+
+.nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: clamp(30px, 5vw, 75px);
+
+    margin-right: 190px;
+}
+
+.nav a {
+    color: var(--lavender);
+
+    font-family: var(--spicy);
+
+    font-size: 1.85rem;
+
+    font-weight: 400;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.nav a:hover {
+    color: var(--cream);
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   HERO
+   ===================================================== */
+
+.hero {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    padding: 80px 6%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background: var(--lavender);
+
+    overflow: hidden;
+}
+
+
+/* Hero doodle background */
+
+.hero-doodle {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    pointer-events: none;
+
+    opacity: 0.95;
+
+    z-index: 0;
+}
+
+
+/* Hero text */
+
+.hero-content {
+    position: relative;
+
+    z-index: 1;
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    transform: translateY(50px);
+}
+
+
+/* Main heading */
+
+.hero h1 {
+    color: var(--purple);
+
+    font-family: var(--spicy);
+
+    font-size: clamp(2.4rem, 4vw, 4rem);
+
+    font-weight: 400;
+
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+
+/* Focus */
+
+a:focus-visible {
+    outline: 3px solid var(--cream);
+
+    outline-offset: 4px;
+
+    border-radius: 6px;
+}
+
+
+/* Handwritten phrase */
+
+.tagline {
+    color: var(--dark-pink);
+
+    font-family: var(--sail);
+
+    font-size: clamp(1.3rem, 2vw, 1.7rem);
+
+    margin-bottom: 140px;
+}
+
+
+/* Services */
+
+.services {
+    color: var(--purple);
+
+    font-family: var(--alike);
+
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+
+    letter-spacing: 0.02em;
+
+    transform: translateY(40px);
+}
+
+
+/* =====================================================
+   GENERAL SECTIONS
+   ===================================================== */
+
+.section {
+    padding: 90px 7%;
+}
+
+
+/* =====================================================
+   ABOUT
+   ===================================================== */
+
+.about {
+    padding-top: 110px;
+
+    padding-bottom: 110px;
+}
+
+
+/* About logo */
+
+.about-heading {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 60px;
+}
+
+.about-heading img {
+    width: clamp(190px, 25vw, 320px);
+
+    height: auto;
+}
+
+
+/* About layout */
+
+.about-grid {
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 1.6fr 0.8fr;
+
+    gap: 130px;
+}
+
+
+/* About text */
+
+.about-text {
+    color: var(--purple);
+
+    font-family: var(--alike);
+
+    transform: translateX(75px);
+
+    font-size: 1.08rem;
+
+    line-height: 1.45;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+}
+
+
+/* Skills */
+
+.skills h3 {
+    color: var(--purple);
+
+    font-family: var(--spicy);
+
+    font-size: 1.25rem;
+
+    font-weight: 400;
+
+    margin-bottom: 18px;
+}
+
+.skills ul {
+    list-style: none;
+}
+
+.skills li {
+    font-family: var(--alike);
+
+    margin-bottom: 8px;
+
+    font-size: 1rem;
+}
+
+.skills li::before {
+    content: "★";
+
+    color: var(--cream);
+
+    margin-right: 8px;
+}
+
+
+/* =====================================================
+   WORK
+   ===================================================== */
+
+.work {
+    padding-top: 20px;
+
+    padding-bottom: 110px;
+}
+
+
+.project-grid {
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 65px 70px;
+}
+
+
+/* =====================================================
+   PROJECT CARDS
+   ===================================================== */
+
+.project-card {
+    position: relative;
+
+    display: block;
+
+    cursor: pointer;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: #aaa;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Card hover */
+
+.project-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 20px 50px
+        rgba(75, 38, 112, 0.35);
+}
+
+
+/* =====================================================
+   PROJECT IMAGE
+   ===================================================== */
+
+.project-card > img {
+    width: 100%;
+
+    aspect-ratio: 1.65 / 1;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+
+/* Image hover */
+
+.project-card:hover > img {
+    transform: scale(1.03);
+
+    filter: brightness(1.08);
+}
+
+
+/* =====================================================
+   PROJECT INFORMATION
+   ===================================================== */
+
+.project-info {
+    position: absolute;
+
+    inset: 0;
+
+    padding: 22px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    align-items: flex-start;
+
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(40, 20, 50, 0.65),
+            rgba(40, 20, 50, 0.15),
+            rgba(40, 20, 50, 0)
+        );
+
+    z-index: 2;
+
+    transition:
+        background 0.4s ease;
+}
+
+
+/* Lighter overlay on hover */
+
+.project-card:hover .project-info {
+    background:
+        linear-gradient(
+            to top,
+            rgba(40, 20, 50, 0.45),
+            rgba(40, 20, 50, 0.08),
+            rgba(40, 20, 50, 0)
+        );
+}
+
+
+/* =====================================================
+   PROJECT TITLE
+   ===================================================== */
+
+.project-info h3 {
+    font-family: var(--spicy);
+
+    font-size: 1.05rem;
+
+    font-weight: 400;
+
+    margin-bottom: 5px;
+}
+
+
+/* =====================================================
+   PROJECT DESCRIPTION
+   ===================================================== */
+
+.project-info p {
+    font-family: var(--alike);
+
+    font-size: 0.75rem;
+
+    opacity: 0.95;
+}
+
+
+/* Image settings */
+
+img {
+    display: block;
+
+    max-width: 100%;
+
+    user-select: none;
+
+    -webkit-user-drag: none;
+}
+
+
+/* =====================================================
+   CONNECT
+   ===================================================== */
+
+.connect {
+    padding-top: 20px;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+
+/* Connect heading */
+
+.connect h2 {
+    color: var(--purple);
+
+    font-family: var(--spicy);
+
+    font-size: clamp(2.4rem, 4vw, 3.5rem);
+
+    font-weight: 400;
+
+    margin-bottom: 55px;
+}
+
+
+/* Social icons */
+
+.socials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(25px, 6vw, 85px);
+    margin-bottom: 70px;
+}
+
+
+/* Social images */
+
+.socials img {
+    width: 85px;
+
+    height: 85px;
+
+    object-fit: contain;
+
+    transition:
+        transform 0.25s ease,
+        filter 0.25s ease;
+}
+
+.socials img:hover {
+    transform:
+        translateY(-6px)
+        scale(1.08)
+        rotate(-3deg);
+}
+
+
+/* Credit */
+
+.credit {
+    color: var(--purple);
+    font-family: var(--sail);
+    font-size: 1.65rem;
+    margin-top: 0;
+    padding-bottom: 10px;
+}
+
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+.footer {
+    background: var(--purple);
+
+    color: var(--white);
+
+    padding: 30px 7% 55px;
+}
+
+
+.footer-grid {
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr
+        0.7fr
+        0.7fr
+        1.4fr;
+
+    gap: 15px;
+
+    transform: translateX(30px);
+}
+
+
+/* Footer logo */
+
+.footer-brand .logo {
+    display: block;
+
+    width: 230px;
+
+    margin-left: 20px;
+
+    margin-bottom: 20px;
+}
+
+.footer-brand .logo img {
+    width: 100%;
+
+    height: auto;
+}
+
+
+/* Footer phrase */
+
+.footer-brand p {
+    color: var(--lavender);
+
+    font-family: var(--sail);
+
+    margin-left: 20px;
+
+    font-size: 1.25rem;
+}
+
+
+/* Only Yuliia is yellow */
+
+.footer-name {
+    color: var(--cream);
+}
+
+
+/* Footer columns */
+
+.footer-column {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 7px;
+
+    transform: translateX(30px);
+}
+
+
+/* Footer headings */
+
+.footer-column h3 {
+    color: var(--pink);
+
+    font-family: var(--spicy);
+
+    font-size: 1.35rem;
+
+    font-weight: 400;
+
+    margin-bottom: 7px;
+}
+
+
+/* Footer links */
+
+.footer-column a {
+    color: var(--white);
+
+    font-family: var(--alike);
+
+    font-size: 1.05rem;
+
+    transition:
+        color 0.2s ease;
+}
+
+
+.footer-column a:hover {
+    color: var(--cream);
+}
+
+
+/* =====================================================
+   TABLET
+   ===================================================== */
+
+@media (max-width: 850px) {
+
+    /* Header */
+
+    .site-header {
+        padding: 20px 5%;
+
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+
+    .site-header .logo {
+        width: 130px;
+    }
+
+
+    .nav {
+        gap: 30px;
+
+        margin-right: 0;
+    }
+
+
+    .nav a {
+        font-size: 1.1rem;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 570px;
+    }
+
+
+    .tagline {
+        margin-bottom: 100px;
+    }
+
+
+    /* About */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+    }
+
+
+    .about-text {
+        transform: none;
+    }
+
+
+    .skills {
+        text-align: center;
+    }
+
+
+    .skills ul {
+        display: inline-block;
+
+        text-align: left;
+    }
+
+
+    /* Footer */
+
+    .footer-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 40px;
+
+        transform: none;
+    }
+
+
+    .footer-column {
+        transform: none;
+    }
+
+
+    .footer-brand .logo,
+    .footer-brand p {
+        margin-left: 0;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    /* Header */
+
+    .site-header {
+        padding: 20px;
+    }
+
+
+    .site-header .logo {
+        width: 120px;
+
+        margin-left: 0;
+    }
+
+
+    .nav {
+        width: 100%;
+
+        justify-content: space-between;
+
+        gap: 10px;
+
+        margin-right: 0;
+    }
+
+
+    .nav a {
+        font-size: 0.95rem;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 520px;
+
+        padding: 50px 20px;
+    }
+
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+
+    .tagline {
+        font-size: 1.1rem;
+
+        margin-bottom: 90px;
+    }
+
+
+    .services {
+        font-size: 0.85rem;
+    }
+
+
+    /* Sections */
+
+    .section {
+        padding-left: 20px;
+
+        padding-right: 20px;
+    }
+
+
+    /* About */
+
+    .about {
+        padding-top: 35px;
+
+        padding-bottom: 80px;
+    }
+
+
+    .about-heading {
+        margin-bottom: 45px;
+    }
+
+
+    .about-heading img {
+        width: 220px;
+    }
+
+
+    .about-text {
+        font-size: 1rem;
+
+        transform: none;
+    }
+
+
+    /* Work */
+
+    .project-grid {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+
+    .project-info {
+        padding: 13px;
+
+        min-height: 75px;
+    }
+
+
+    .project-info h3 {
+        font-size: 0.9rem;
+    }
+
+
+    .project-info p {
+        font-size: 0.68rem;
+    }
+
+
+    /* Connect */
+
+    .socials {
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        margin-bottom: 45px;
+    }
+
+
+    .socials img {
+        width: 52px;
+
+        height: 52px;
+    }
+
+
+    .credit {
+        font-size: 1.15rem;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 45px 25px;
+    }
+
+
+    .footer-grid {
+        grid-template-columns:
+            1fr 1fr;
+
+        gap: 40px 25px;
+
+        transform: none;
+    }
+
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+
+    .footer-brand .logo {
+        width: 160px;
+
+        margin-left: 0;
+    }
+
+
+    .footer-brand p {
+        margin-left: 0;
+    }
+
+
+    .footer-column {
+        transform: none;
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+   ===================================================== */
+
+@media (max-width: 380px) {
+
+    .nav a {
+        font-size: 0.85rem;
+    }
+
+
+    .hero h1 {
+        font-size: 1.7rem;
+    }
+
+
+    .services {
+        font-size: 0.75rem;
+    }
+
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
